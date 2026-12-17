@@ -10,17 +10,9 @@
 	<meta name="keywords"
 		content="agenda, cuaderno, bitacora, quagenda, venta de cuadernos, venta de agendas, agenda 2021, cuadernos A4, bitacoras de viaje, sketch books, bitacora de dibujo">
 	<title> Quagenda &reg; | Blog </title>
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-		integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-	<link rel="stylesheet" href="css/normalize.css">
-	<link rel="stylesheet" href="css/style.css">
-	<link
-		href="https://fonts.googleapis.com/css2?family=Lustria&family=Ubuntu+Condensed&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
-		rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700;800;900&display=swap"
-		rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css" />
-	<script src="https://kit.fontawesome.com/8ee6cf5ee4.js" crossorigin="anonymous"></script>
+
+	<link rel="stylesheet" href="css/edition.css">
+
 	<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
 	<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
@@ -31,25 +23,19 @@
 	<script defer src="./js/shopCart.js"></script>
 	<script defer src="./js/validation.js"></script>
 
-
 </head>
 
-<body>
+<body class="blog">
 	<div class="contenedor">
 
 		<header class="header">
 			<div class="header__contenedor">
 
-				<a href="/index.html"><img class="header__logo" src="images/Logo-web-AM.svg" alt="logo"> </a>
+				<a href="index.html"><img class="header__logo" src="images/Logo-web-AM.svg" alt="Quagenda"> </a>
 
-				<input type="checkbox" id="hamb" class="hamb">
-				<label for="hamb" class="hamb__label">
-					<span class="hamb__button">
-						<i class="hamb__icon fas fa-bars"></i>
-					</span>
-				</label>
+				<button class="hamb" aria-label="Menú" aria-expanded="false" aria-controls="menu-principal"></button>
 
-				<nav class="menu">
+				<nav id="menu-principal" class="menu">
 					<ul class="menu__list">
 						<li class="menu__item"> <a class="menu__link" href="index.html"> Inicio </a></li>
 						<li class="menu__item"> <a class="menu__link" href="nosotros.html"> Nosotros </a></li>
@@ -60,14 +46,14 @@
 								<li class="menu__sub-item"> <a class="menu__sub-link"
 										href="productos.html#cuaderno">Cuadernos</a></li>
 								<li class="menu__sub-item"> <a class="menu__sub-link"
-										href="productos.html#bitacora">Bitacoras</a></li>
+										href="productos.html#quagenda">Bitacoras</a></li>
 							</ul>
 						</li>
-						<li class="menu__item"> <a class="menu__link" href="blog.html"> Blog </a></li>
+						<li class="menu__item"> <a class="menu__link" href="blog.html" aria-current="page"> Blog </a></li>
 						<li class="menu__item"> <a class="menu__link" href="contacto.html"> Contacto </a></li>
 
 						<li class="menu__item menu__instagram">
-							<a class="menu__link menu__link-insta"
+							<a aria-label="Instagram" class="menu__link menu__link-insta"
 								href="https://www.instagram.com/quagenda_/?hl=es-la"><i
 									class="menu__icon fab fa-instagram"></i></a>
 						</li>
@@ -85,8 +71,8 @@
 						<h1 class="banner__titulos__h1">Nuestro blog.</h1>
 
 					</div>
-					<a class="banner__btn" href="/productos.html#quagenda">
-						<button class="banner__btn__button">ver quagendas.</button>
+					<a class="banner__btn" href="productos.html#quagenda">
+						ver quagendas.
 					</a>
 				</div>
 
@@ -99,19 +85,17 @@
 					<h1 class=" main__titulos--h1 ">Historias que se mueven?</h1>
 					<h3 class="main__titulos--h3">Hay muchas para contar.</h1>
 
-
 				</section>
 
-
-				<section id="blog1" class="blog">
+				<section class="blog">
 					<div class="blog__contenedor">
-						<article class="blog__art ">
+						<article id="blog1" class="blog__art ">
 							<div class="blog__imagen  ">
 								<img class="blog__imagen__img blog__imagen__img--der" src="images/blog-1.jpg"
 									alt="foto-blog-1">
 							</div>
 							<div class="blog__cont blog__cont--der ">
-								<h4 id="blog2" class="blog__cont--titulo">"Cualquier cosa que puedes imaginar, lo puedes
+								<h4 class="blog__cont--titulo">"Cualquier cosa que puedes imaginar, lo puedes
 									crear."</h4>
 								<p class="blog__txt"> De esta manera podemos conseguir grandes cosas, partiendo de una
 									idea, se imagina y se le ponen todas la ganas. El primer paso, es sin duda,<strong>
@@ -127,7 +111,7 @@
 									<div class="modal-dialog modal-dialog-centered ">
 										<div class="modal-content modals-content">
 											<div class="modal-header-color">
-												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="logo">
+												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="Quagenda">
 												<button type="button" class="close" data-dismiss="modal"
 													aria-label="Close">
 													<span aria-hidden="true">&times;</span>
@@ -203,13 +187,13 @@
 							</div>
 						</article>
 
-						<article class="blog__art blog__art--izq">
+						<article id="blog2" class="blog__art blog__art--izq">
 							<div class="blog__imagen">
 								<img class="blog__imagen__img blog__imagen__img--izq" src="images/blog-2.jpg"
 									alt="foto-blog-1">
 							</div>
 							<div class="blog__cont blog__cont--izq">
-								<h4 id="blog3" class="blog__cont--titulo">"Busca lo que enciende tu alma."</h4>
+								<h4 class="blog__cont--titulo">"Busca lo que enciende tu alma."</h4>
 								<p class="blog__txt">Imagina por un instante como te sentirias haciendo lo que más te
 									gusta y poder disfrutar de hacerlo al mismo tiempo. Imagina la energía e inspiración
 									que tendrías viviendo y experimentandolo...</p>
@@ -223,7 +207,7 @@
 									<div class="modal-dialog modal-dialog-centered ">
 										<div class="modal-content modals-content">
 											<div class="modal-header-color">
-												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="logo">
+												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="Quagenda">
 												<button type="button" class="close" data-dismiss="modal"
 													aria-label="Close">
 													<span aria-hidden="true">&times;</span>
@@ -297,13 +281,13 @@
 								</div>
 							</div>
 						</article>
-						<article class="blog__art">
+						<article id="blog3" class="blog__art">
 							<div class="blog__imagen">
 								<img class="blog__imagen__img blog__imagen__img--der" src="images/blog-3.jpg"
 									alt="foto-blog-3">
 							</div>
 							<div class="blog__cont blog__cont--der">
-								<h4 id="blog4" class="blog__cont--titulo">"Tu imaginaci&oacute;n es tu mejor herramienta
+								<h4 class="blog__cont--titulo">"Tu imaginaci&oacute;n es tu mejor herramienta
 									para la vida."</h4>
 								<p class="blog__txt">Nuestra realidad o nuestra creación de la realidad ha sido
 									elaborada con nuestra mente. Por este motivo si queres transformar tu vida, la clave
@@ -320,7 +304,7 @@
 									<div class="modal-dialog modal-dialog-centered">
 										<div class="modal-content">
 											<div class="modal-header-color">
-												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="logo">
+												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="Quagenda">
 												<button type="button" class="close" data-dismiss="modal"
 													aria-label="Close">
 													<span aria-hidden="true">&times;</span>
@@ -398,13 +382,13 @@
 								</div>
 							</div>
 						</article>
-						<article class="blog__art blog__art--izq">
+						<article id="blog4" class="blog__art blog__art--izq">
 							<div class="blog__imagen">
 								<img class="blog__imagen__img blog__imagen__img--izq" src="images/blog-4.jpg"
 									alt="foto-blog-4">
 							</div>
 							<div class="blog__cont blog__cont--izq">
-								<h4 id="blog5" class="blog__cont--titulo">"Si te sientes bien, est&aacute;s donde debes
+								<h4 class="blog__cont--titulo">"Si te sientes bien, est&aacute;s donde debes
 									estar."</h4>
 								<p class="blog__txt">La <strong>felicidad</strong> es el producto de una perspectiva
 									cargada de mayor
@@ -420,7 +404,7 @@
 									<div class="modal-dialog modal-dialog-centered">
 										<div class="modal-content">
 											<div class="modal-header-color">
-												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="logo">
+												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="Quagenda">
 												<button type="button" class="close" data-dismiss="modal"
 													aria-label="Close">
 													<span aria-hidden="true">&times;</span>
@@ -498,13 +482,13 @@
 								</div>
 							</div>
 						</article>
-						<article class="blog__art">
+						<article id="blog5" class="blog__art">
 							<div class="blog__imagen">
 								<img class="blog__imagen__img blog__imagen__img--der" src="images/blog-5.jpg"
 									alt="foto-blog-5">
 							</div>
 							<div class="blog__cont blog__cont--der">
-								<h4 id="blog6" class="blog__cont--titulo">"Te conviertes en lo que m&aacute;s piensas.
+								<h4 class="blog__cont--titulo">"Te conviertes en lo que m&aacute;s piensas.
 									Pero tambi&eacute;n atraes lo que m&aacute;s piensas."</h4>
 								<p class="blog__txt">La ley de atracción dice que <strong>lo semejante atrae a lo
 										semejante</strong>, y
@@ -520,7 +504,7 @@
 									<div class="modal-dialog modal-dialog-centered">
 										<div class="modal-content">
 											<div class="modal-header-color">
-												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="logo">
+												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="Quagenda">
 												<button type="button" class="close" data-dismiss="modal"
 													aria-label="Close">
 													<span aria-hidden="true">&times;</span>
@@ -595,7 +579,7 @@
 								</div>
 							</div>
 						</article>
-						<article class="blog__art blog__art--izq">
+						<article id="blog6" class="blog__art blog__art--izq">
 							<div class="blog__imagen">
 								<img class="blog__imagen__img blog__imagen__img--izq" src="images/blog-6.jpg"
 									alt="foto-blog-6">
@@ -617,7 +601,7 @@
 									<div class="modal-dialog modal-dialog-centered">
 										<div class="modal-content">
 											<div class="modal-header-color">
-												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="logo">
+												<img class="modal-logo" src="images/Logo-web-AM.svg" alt="Quagenda">
 												<button type="button" class="close" data-dismiss="modal"
 													aria-label="Close">
 													<span aria-hidden="true">&times;</span>
@@ -718,11 +702,11 @@
 		</main>
 
 		<!-- inicio boton whatsapp -->
-		<a class="whatsapp-button" target="blank" href="https://wa.me/5493516367968"><i
+		<a aria-label="WhatsApp" class="whatsapp-button" target="blank" href="https://wa.me/5493516367968"><i
 				class="fab fa-whatsapp text-white"></i></a>
 		<!-- fin boton whatsapp -->
 		<!-- inicio boton Carrito -->
-		<button class="carrito-button" type="button"><i class="fas fa-shopping-cart"></i></button>
+		<button aria-label="Carrito" class="carrito-button" type="button"><i class="fas fa-shopping-cart"></i></button>
 
 		<div class="carrito-items"></div>
 
@@ -878,7 +862,7 @@
 					<div class="footer__titulo__txt">CONTACTO</div>
 				</div>
 				<div class="footer__enlaces__info">
-					<a class="footer__enlaces__link" target="blank" href="gmail"><i class="far fa-envelope"></i>
+					<a class="footer__enlaces__link" target="blank" href="mailto:quagendaoficial@gmail.com"><i class="far fa-envelope"></i>
 						<span class="footer__enlaces__txt">quagendaoficial@gmail.com </span></a>
 				</div>
 
@@ -891,13 +875,13 @@
 
 				<div class="footer__enlaces__info">
 					<a class="footer__enlaces__link" target="blank"
-						href="https://www.instagram.com/quagenda_/?hl=es-la"><i class="fas fa-phone-alt"></i>
+						href="tel:+5493516367968"><i class="fas fa-phone-alt"></i>
 						<span class="footer__enlaces__txt">351-6367968</span></a>
 				</div>
 
 				<div class="footer__enlaces__info">
 					<a class="footer__enlaces__link" target="blank"
-						href="https://www.instagram.com/quagenda_/?hl=es-la"><i class="fas fa-map-marker-alt"></i>
+						href="https://maps.google.com/?q=Cordoba,Argentina"><i class="fas fa-map-marker-alt"></i>
 						<span class="footer__enlaces__txt">Cordoba, Argentina</span></a>
 				</div>
 
@@ -913,16 +897,12 @@
 
 	<!-- Optional JavaScript -->
 	<!-- jQuery first, then Popper.js, then Bootstrap JS -->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"
-		integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg=="
-		crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
-		integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous">
-	</script>
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
-		integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous">
-	</script>
-	<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+
+    <script src="js/jquery.min.js"></script>
+    <script src="bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sweetalert.min.js"></script>
+    <script src="js/edition.js"></script>
 </body>
 
 </html>

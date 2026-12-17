@@ -19,6 +19,7 @@ function crearCards(arr) {
 
         // IMAGEN-------------------
         const $img = document.createElement('img');
+        $img.alt = producto.nombre;
         $img.className = 'cards__img';
         $img.setAttribute('src', producto['img'].img);
 
@@ -78,10 +79,10 @@ function crearCards(arr) {
             'data-target': `#exampleModal${
                 producto['id']
             }`,
-            'onclick': "openModal()"
         })
 
         const $btnCarrito = document.createElement('button');
+        $btnCarrito.setAttribute("aria-label", "Agregar al carrito: " + producto.nombre);
         $btnCarrito.className = 'btn btn__modal addToCart'; // Ya tiene un Event Listener asignado
         setAttributes($btnCarrito, {
             'type': 'button',
@@ -101,6 +102,9 @@ function crearCards(arr) {
         $iconoPreVta.textContent = 'pre venta'
 
         // ----Agrego cada hijo  a su padre-----
+        $linkFoto.href = "#exampleModal" + producto.id;
+        $linkFoto.dataset.toggle = "modal";
+        $linkFoto.dataset.target = $linkFoto.hash;
         $linkFoto.appendChild($img);
         $divFoto.appendChild($linkFoto);
 

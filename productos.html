@@ -10,9 +10,17 @@
 	<meta name="keywords"
 		content="agenda, cuaderno, bitacora, quagenda, venta de cuadernos, venta de agendas, agenda 2021, cuadernos A4, bitacoras de viaje, sketch books, bitacora de dibujo">
 	<title> Quagenda &reg; | Productos </title>
-
-	<link rel="stylesheet" href="css/edition.css">
-
+	<link rel="stylesheet" href="bootstrap/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/fontello.css">
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Lustria&family=Ubuntu+Condensed&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700;800;900&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css" />
+	<script src="https://kit.fontawesome.com/8ee6cf5ee4.js" crossorigin="anonymous"></script>
 	<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
 	<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
@@ -23,37 +31,43 @@
 	<script defer src="./js/shopCart.js"></script> <!-- Relative Path -->
 	<script defer src="./js/validation.js"></script>
 
+
 </head>
 
-<body class="productos">
+<body>
 	<div class="contenedor">
 
 		<header class="header">
 			<div class="header__contenedor">
 
-				<a href="index.html"><img class="header__logo" src="images/Logo-web-AM.svg" alt="Quagenda"> </a>
+				<a href="/index.html"><img class="header__logo" src="images/Logo-web-AM.svg" alt="logo"> </a>
 
-				<button class="hamb" aria-label="Menú" aria-expanded="false" aria-controls="menu-principal"></button>
+				<input type="checkbox" id="hamb" class="hamb">
+				<label for="hamb" class="hamb__label">
+					<span class="hamb__button">
+						<i class="hamb__icon fas fa-bars"></i>
+					</span>
+				</label>
 
-				<nav id="menu-principal" class="menu">
+				<nav class="menu">
 					<ul class="menu__list">
 						<li class="menu__item"> <a class="menu__link" href="index.html"> Inicio </a></li>
 						<li class="menu__item"> <a class="menu__link" href="nosotros.html"> Nosotros </a></li>
-						<li class="menu__item"> <a class="menu__link" href="productos.html" aria-current="page"> Productos</a>
+						<li class="menu__item"> <a class="menu__link" href="productos.html"> Productos</a>
 							<ul class="menu__sub-list">
 								<li class="menu__sub-item"> <a class="menu__sub-link"
 										href="productos.html#quagenda">Quagendas</a></li>
 								<li class="menu__sub-item"> <a class="menu__sub-link"
 										href="productos.html#cuaderno">Cuadernos</a></li>
 								<li class="menu__sub-item"> <a class="menu__sub-link"
-										href="productos.html#quagenda">Bitacoras</a></li>
+										href="productos.html#bitacora">Bitacoras</a></li>
 							</ul>
 						</li>
 						<li class="menu__item"> <a class="menu__link" href="blog.html"> Blog </a></li>
 						<li class="menu__item"> <a class="menu__link" href="contacto.html"> Contacto </a></li>
 
 						<li class="menu__item menu__instagram">
-							<a aria-label="Instagram" class="menu__link menu__link-insta"
+							<a class="menu__link menu__link-insta"
 								href="https://www.instagram.com/quagenda_/?hl=es-la"><i
 									class="menu__icon fab fa-instagram"></i></a>
 						</li>
@@ -71,8 +85,8 @@
 						<h1 class="banner__titulos__h1">Animate a soñar.</h1>
 
 					</div>
-					<a class="banner__btn" href="productos.html#quagenda">
-						ver quagendas.
+					<a class="banner__btn" href="/productos.html#quagenda">
+						<button class="banner__btn__button">ver quagendas.</button>
 					</a>
 				</div>
 
@@ -96,12 +110,12 @@
 			</div>
 		</main>
 		<!-- inicio boton whatsapp -->
-		<a aria-label="WhatsApp" class="whatsapp-button" target="blank" href="https://wa.me/5493516367968"><i
+		<a class="whatsapp-button" target="blank" href="https://wa.me/5493516367968"><i
 				class="fab fa-whatsapp text-white"></i></a>
 		<!-- fin boton whatsapp -->
 
 		<!-- inicio boton Carrito -->
-		<button aria-label="Carrito" class="carrito-button" type="button"><i class="fas fa-shopping-cart"></i></button>
+		<button class="carrito-button" type="button"><i class="fas fa-shopping-cart"></i></button>
 
 		<div class="carrito-items"></div>
 
@@ -263,7 +277,7 @@
 					<div class="footer__titulo__txt">CONTACTO</div>
 				</div>
 				<div class="footer__enlaces__info">
-					<a class="footer__enlaces__link" target="blank" href="mailto:quagendaoficial@gmail.com"><i class="far fa-envelope"></i>
+					<a class="footer__enlaces__link" target="blank" href="gmail"><i class="far fa-envelope"></i>
 						<span class="footer__enlaces__txt">quagendaoficial@gmail.com </span></a>
 				</div>
 
@@ -276,13 +290,13 @@
 
 				<div class="footer__enlaces__info">
 					<a class="footer__enlaces__link" target="blank"
-						href="tel:+5493516367968"><i class="fas fa-phone-alt"></i>
+						href="https://www.instagram.com/quagenda_/?hl=es-la"><i class="fas fa-phone-alt"></i>
 						<span class="footer__enlaces__txt">351-6367968</span></a>
 				</div>
 
 				<div class="footer__enlaces__info">
 					<a class="footer__enlaces__link" target="blank"
-						href="https://maps.google.com/?q=Cordoba,Argentina"><i class="fas fa-map-marker-alt"></i>
+						href="https://www.instagram.com/quagenda_/?hl=es-la"><i class="fas fa-map-marker-alt"></i>
 						<span class="footer__enlaces__txt">Cordoba, Argentina</span></a>
 				</div>
 
@@ -301,12 +315,15 @@
 
 	<!-- Optional JavaScript -->
 	<!-- jQuery first, then Popper.js, then Bootstrap JS -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"
+		integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg=="
+		crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+		integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous">
+	</script>
+	<script src="bootstrap/dist/js/bootstrap.min.js"></script>
+	<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
 
-
-    <script src="js/jquery.min.js"></script>
-    <script src="bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/sweetalert.min.js"></script>
-    <script src="js/edition.js"></script>
 </body>
 
 </html>
